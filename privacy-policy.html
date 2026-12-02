@@ -59,13 +59,9 @@
     }
 
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
       color: var(--text);
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.1rem;
     }
 
     .lang-switch {
@@ -160,15 +156,6 @@
       margin-bottom: 6px;
     }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
     .callout {
       background: var(--badge-bg);
       border-left: 4px solid var(--accent);
@@ -207,7 +194,7 @@
 <body>
   <div class="container">
     <div class="topbar">
-      <a class="brand" href="https://fabriciosanfelice-byte.github.io/">← SanKoin</a>
+      <div class="brand">SanKoin</div>
       <div class="lang-switch" role="group" aria-label="Idioma / Language">
         <button type="button" class="lang-btn" id="btn-pt" onclick="setLang('pt')">Português (BR)</button>
         <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
@@ -257,7 +244,7 @@
         <ul>
           <li><strong>Dados processados pelo SDK:</strong> ID de Publicidade do Google (<code>AD_ID</code>), endereço IP, modelo do aparelho, idioma, sistema operacional e métricas de exibição/interação com anúncios.</li>
           <li><strong>Anúncios premiados:</strong> ao assistir a um anúncio premiado, enviamos à Unity apenas um identificador público anônimo (hash SHA-256) da carteira interna do app para confirmar a recompensa no servidor — nunca dados pessoais nem o código secreto de recuperação.</li>
-          <li><strong>Política da Unity:</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li>O tratamento desses dados segue a Política de Privacidade da Unity Technologies.</li>
         </ul>
 
         <h3>B. Compras no App e Assinaturas (Google Play Billing)</h3>
@@ -268,7 +255,7 @@
         <ul>
           <li>Todo o pagamento é processado diretamente pela Google Play. Nós não temos acesso aos seus dados de cartão ou conta bancária.</li>
           <li>O aplicativo recebe apenas comprovantes técnicos (<em>purchase tokens</em>) utilizados para validar e liberar os benefícios adquiridos.</li>
-          <li><strong>Política do Google:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>O processamento de pagamentos segue a Política de Privacidade do Google.</li>
         </ul>
 
         <h3>C. Carteira Anônima Recuperável, Cloudflare e Google Block Store</h3>
@@ -280,7 +267,7 @@
         <ul>
           <li><strong>Validação em servidor (Cloudflare):</strong> o aplicativo envia o identificador anônimo da carteira e os tokens técnicos de compra da Google Play via HTTPS/TLS ao nosso gateway na <strong>Cloudflare</strong> para verificar a autenticidade junto à Google Play e sincronizar saldos VIP, check-ins diários, recompensas e mascotes adquiridos. Tokens de compra e códigos de recuperação não são gravados em logs.</li>
           <li><strong>Google Block Store:</strong> utilizado pelo Google Play Services para salvar a credencial anônima de recuperação (com suporte a backup em nuvem do Android, quando ativado pelo usuário) e o prazo local de recompensas, permitindo restaurar benefícios automaticamente após reinstalação.</li>
-          <li><strong>Política da Cloudflare:</strong> <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">https://www.cloudflare.com/privacypolicy/</a></li>
+          <li>O tráfego de rede e a infraestrutura seguem as políticas de privacidade da Cloudflare e do Google.</li>
         </ul>
 
         <h3>D. Integridade e Segurança (Google Play Integrity API e Firebase App Check)</h3>
@@ -291,7 +278,7 @@
         </p>
         <ul>
           <li>Nosso gateway na Cloudflare também pode processar temporariamente o endereço IP apenas para limitação de taxa (<em>rate limiting</em>) contra abusos, sem registrar IPs ou dados pessoais em logs.</li>
-          <li><strong>Política do Google / Firebase:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Os serviços Play Integrity e Firebase App Check seguem a Política de Privacidade do Google.</li>
         </ul>
 
         <h3>E. Consultas de Cotações, Mercados e Recursos Externos</h3>
@@ -302,7 +289,7 @@
         </p>
         <ul>
           <li><strong>Provedores de dados utilizados (via gateway ou contingência):</strong> CoinMarketCap, CoinGecko (incluindo fallback e ícones), Binance, CoinCap, CryptoCompare, AwesomeAPI, Frankfurter, ExchangeRate-API, FloatRates, BRAPI e TWSE (dados públicos).</li>
-          <li><strong>Links educativos externos:</strong> na área de aprendizado e atribuições, tocar em links para fontes oficiais (como bancos centrais ou provedores de dados) abre o navegador do seu dispositivo, sujeito às políticas de privacidade dos respectivos sites.</li>
+          <li><strong>Fontes educativas externas:</strong> na área de aprendizado e atribuições, optar por abrir fontes oficiais (como bancos centrais ou provedores de dados) direciona ao navegador do seu dispositivo, sujeito às políticas de privacidade dos respectivos sites.</li>
           <li><strong>Google Play In-App Review e In-App Updates:</strong> utilizados para oferecer avaliações opcionais na loja e avisos de atualização do aplicativo.</li>
         </ul>
 
@@ -373,8 +360,7 @@
         <p>Se tiver dúvidas, sugestões ou solicitações relacionadas à privacidade ou ao SanKoin, fale conosco:</p>
         <ul>
           <li><strong>Desenvolvedor:</strong> Fabrício Vieira Sanfelice (TradeVsan)</li>
-          <li><strong>Site oficial:</strong> <a href="https://fabriciosanfelice-byte.github.io/">https://fabriciosanfelice-byte.github.io/</a></li>
-          <li><strong>E-mail de suporte:</strong> <a href="mailto:suportetradevsan@gmail.com">suportetradevsan@gmail.com</a></li>
+          <li><strong>E-mail de suporte:</strong> suportetradevsan@gmail.com</li>
         </ul>
       </article>
 
@@ -422,7 +408,7 @@
         <ul>
           <li><strong>Data processed by the SDK:</strong> Google Advertising ID (<code>AD_ID</code>), IP address, device model, language, operating system, and ad interaction metrics (views and clicks).</li>
           <li><strong>Rewarded ads:</strong> when you choose to watch a rewarded ad, the app sends only a public anonymous identifier (SHA-256 hash) of the internal wallet to Unity for server-to-server reward confirmation — never personal data or the secret recovery code.</li>
-          <li><strong>Unity Privacy Policy:</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li>Data processing by Unity Ads is governed by the Unity Technologies Privacy Policy.</li>
         </ul>
 
         <h3>B. In-App Purchases and Subscriptions (Google Play Billing)</h3>
@@ -433,7 +419,7 @@
         <ul>
           <li>All payment details are processed directly by Google Play. We never receive or store credit card or banking information.</li>
           <li>The app receives only technical purchase tokens used to validate and deliver your purchased entitlements.</li>
-          <li><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Payment processing is governed by the Google Privacy Policy.</li>
         </ul>
 
         <h3>C. Recoverable Anonymous Wallet, Cloudflare &amp; Google Block Store</h3>
@@ -445,7 +431,7 @@
         <ul>
           <li><strong>Server verification (Cloudflare):</strong> the app transmits the anonymous wallet credential and Google Play purchase tokens over HTTPS/TLS to our <strong>Cloudflare</strong> gateway to validate purchases with Google Play and synchronize VIP time, daily check-ins, rewarded time, and owned mascots. Purchase tokens and recovery credentials are never written to logs.</li>
           <li><strong>Google Block Store:</strong> used via Google Play Services to store the anonymous recovery credential (with Android cloud backup support when enabled on your device) and local reward expiry so benefits can be restored automatically upon reinstallation.</li>
-          <li><strong>Cloudflare Privacy Policy:</strong> <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">https://www.cloudflare.com/privacypolicy/</a></li>
+          <li>Network transport and infrastructure are governed by the Cloudflare and Google privacy policies.</li>
         </ul>
 
         <h3>D. App Integrity &amp; Security (Google Play Integrity API &amp; Firebase App Check)</h3>
@@ -456,7 +442,7 @@
         </p>
         <ul>
           <li>Our Cloudflare gateway may transiently process IP addresses solely for abuse prevention and rate limiting, without logging IP addresses or personal identifiers.</li>
-          <li><strong>Google / Firebase Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Play Integrity and Firebase App Check are governed by the Google Privacy Policy.</li>
         </ul>
 
         <h3>E. Market Quotes, Stock Data &amp; External Resources</h3>
@@ -467,7 +453,7 @@
         </p>
         <ul>
           <li><strong>Market data providers (via gateway or fallback):</strong> CoinMarketCap, CoinGecko (including fallback and icons), Binance, CoinCap, CryptoCompare, AwesomeAPI, Frankfurter, ExchangeRate-API, FloatRates, BRAPI, and TWSE (public open data).</li>
-          <li><strong>External educational links:</strong> tapping reference links in the learning or attribution sections opens your device’s browser, subject to the respective third-party websites’ privacy policies.</li>
+          <li><strong>External educational references:</strong> choosing to open official reference sources in the learning or attribution sections opens your device’s browser, subject to the respective third-party websites’ privacy policies.</li>
           <li><strong>Google Play In-App Review &amp; In-App Updates:</strong> used to offer optional Play Store reviews and app update notifications.</li>
         </ul>
 
@@ -537,8 +523,7 @@
         <p>If you have questions, suggestions, or privacy requests regarding SanKoin, please contact us:</p>
         <ul>
           <li><strong>Developer:</strong> Fabrício Vieira Sanfelice (TradeVsan)</li>
-          <li><strong>Official website:</strong> <a href="https://fabriciosanfelice-byte.github.io/">https://fabriciosanfelice-byte.github.io/</a></li>
-          <li><strong>Support email:</strong> <a href="mailto:suportetradevsan@gmail.com">suportetradevsan@gmail.com</a></li>
+          <li><strong>Support email:</strong> suportetradevsan@gmail.com</li>
         </ul>
       </article>
     </main>
